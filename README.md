@@ -7,7 +7,7 @@
 
 <div align="center">
   
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Crimson+Text&weight=600&size=24&pause=1000&color=C2B3FF&center=true&vCenter=true&width=600&lines=second+year+engineering+student;tinkering+with+code+and+random+ideas)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Crimson+Text&weight=600&size=24&pause=1000&color=C2B3FF&center=true&vCenter=true&width=600&lines=third+year+engineering+student;tinkering+with+code+and+random+ideas)
 
 </div>
 
