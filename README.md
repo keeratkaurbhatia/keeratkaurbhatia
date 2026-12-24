@@ -11,6 +11,13 @@
 
 </div>
 
+<div align="center">
+
+<sub>*welcome to my corner of the internet — heavily inspired by old-school tumblr pages, glittery gifs & late-night html edits.*</sub>
+
+</div>
+
+---
 ---
 
 <div align="center">
@@ -52,7 +59,7 @@ const currentGoals = {
 ### ✧ github aura farming ✧
 
 
-![](https://github-readme-stats.vercel.app/api?username=keeratkaurbhatia&theme=synthwave&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://github-readme-stats.vercel.app/api?username=keeratkaurbhatia&theme=synthwave&hide_border=false&include_all_commits=false&count_private=false&hide_rank=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=keeratkaurbhatia&theme=synthwave&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=keeratkaurbhatia&theme=synthwave&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
